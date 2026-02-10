@@ -1,7 +1,7 @@
 [project]
-name = "placeholder_project_name"
-version = "0.0.1"
-description = "Your project description here"
+name = "Shrink_Ray v2.2"
+version = "2.069"
+description = " Moon shrinkingh program"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
